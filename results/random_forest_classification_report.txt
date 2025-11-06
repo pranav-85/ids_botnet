@@ -1,0 +1,16 @@
+Random Forest Classification Report
+============================================================
+
+              precision    recall  f1-score   support
+
+           0       0.98      0.99      0.98    453102
+           1       0.99      0.98      0.98    453102
+
+    accuracy                           0.98    906204
+   macro avg       0.98      0.98      0.98    906204
+weighted avg       0.98      0.98      0.98    906204
+
+
+Confusion Matrix:
+[[446819, 6283],
+ [10091, 443011]]

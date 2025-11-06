@@ -1,0 +1,19 @@
+{
+  "model_name": "IsolationForest",
+  "accuracy": 0.4933690427321001,
+  "precision": 0.3306451634362672,
+  "recall": 0.4933690427321001,
+  "f1_score": 0.33319480373001964,
+  "roc_auc": null,
+  "classification_report": "              precision    recall  f1-score   support\n\n           0       0.50      0.98      0.66    453102\n           1       0.16      0.00      0.01    453102\n\n    accuracy                           0.49    906204\n   macro avg       0.33      0.49      0.33    906204\nweighted avg       0.33      0.49      0.33    906204\n",
+  "confusion_matrix": [
+    [
+      445618,
+      7484
+    ],
+    [
+      451627,
+      1475
+    ]
+  ]
+}

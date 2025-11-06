@@ -1,0 +1,15 @@
+KMeans Classification Report
+============================================================
+
+              precision    recall  f1-score   support
+
+           0       0.68      0.53      0.60    453102
+           1       0.62      0.75      0.68    453102
+
+    accuracy                           0.64    906204
+   macro avg       0.65      0.64      0.64    906204
+weighted avg       0.65      0.64      0.64    906204
+
+
+Confusion Matrix:
+[[241797, 211305], [111697, 341405]]

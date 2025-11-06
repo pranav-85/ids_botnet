@@ -1,0 +1,54 @@
+{
+    "project_info": {
+        "name": "Botnet Detection CLI Tool",
+        "version": "2.0.0",
+        "description": "Enhanced CLI tool for botnet detection with tcpreplay integration"
+    },
+    "paths": {
+        "jar_file": "../CICFlowMeter/target/SimpleFlowMeterV4-0.0.4-SNAPSHOT-jar-with-dependencies.jar",
+        "java_lib_path": "../CICFlowMeter/jnetpcap/win/jnetpcap-1.4.r1425",
+        "models_dir": "../models",
+        "output_dir": "../output",
+        "logs_dir": "../logs"
+    },
+    "capture_settings": {
+        "default_interface": "Ethernet",
+        "default_duration": 30,
+        "max_duration": 3600,
+        "buffer_size": 65536
+    },
+    "model_settings": {
+        "default_model": "rf",
+        "available_models": ["rf", "xgb", "lgb", "svm", "iforest", "kmeans"],
+        "confidence_thresholds": {
+            "high": 0.8,
+            "medium": 0.6,
+            "low": 0.4
+        }
+    },
+    "logging": {
+        "default_level": "INFO",
+        "max_log_size_mb": 50,
+        "backup_count": 5,
+        "console_output": true
+    },
+    "preprocessing": {
+        "feature_scaling": true,
+        "handle_missing_values": "median",
+        "outlier_detection": true,
+        "max_features": 100
+    },
+    "tcpreplay": {
+        "default_speed": "1x",
+        "loop_count": 1,
+        "packet_limit": null,
+        "timing_mode": "accurate"
+    },
+    "alerts": {
+        "enable_email": false,
+        "email_smtp": "smtp.gmail.com",
+        "email_port": 587,
+        "high_confidence_alert": true,
+        "batch_summary": true
+    }
+}

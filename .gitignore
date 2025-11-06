@@ -1,0 +1,67 @@
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Python caches and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data, inputs and outputs
+data/
+input/
+output/
+logs/
+*.log
+*.csv
+
+# Models and large artifacts
+models/
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# CICFlowMeter / Java
+CICFlowMeter/target/
+CICFlowMeter/build/
+CICFlowMeter/.gradle/
+CICFlowMeter/*.jar
+
+# Jupyter
+.ipynb_checkpoints
+
+
+# Docker
+.dockerignore
+Dockerfile
+
+# Environment files
+.env
+.env.*
+
+# Misc
+*.swp
+*.bak
+*.tmp

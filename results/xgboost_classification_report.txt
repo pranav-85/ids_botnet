@@ -1,0 +1,15 @@
+XGBoost Classification Report
+============================================================
+
+              precision    recall  f1-score   support
+
+           0       0.95      0.99      0.97    453102
+           1       0.99      0.95      0.97    453102
+
+    accuracy                           0.97    906204
+   macro avg       0.97      0.97      0.97    906204
+weighted avg       0.97      0.97      0.97    906204
+
+
+Confusion Matrix:
+[[450346, 2756], [21833, 431269]]
